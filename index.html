@@ -1,0 +1,52 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Button Example</title>
+</head>
+<body id="body">
+    <script>
+        function ab() {
+            let btn = document.createElement("button");
+            let body = document.getElementById('body');
+            btn.textContent = "Hello"; // safer than innerHTML for plain text
+            btn.textContent= "Hii";
+            body.appendChild(btn);
+        }
+    </script>
+
+    <!-- Add text to the first button so it's visible -->
+    <!-- <button onclick="ab()">Add "Hello" Button</button>
+</body>
+</html> --> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Two Buttons Example</title>
+</head>
+<body id="body">
+    <script>
+        // Function to create a "Hello" button
+        function createHelloButton() {
+            const newButton = document.createElement("button");
+            newButton.textContent = "Hello";
+            document.getElementById("body").appendChild(newButton);
+        }
+
+        // Function to create a "Hii" button
+        function createHiiButton() {
+            const newButton = document.createElement("button");
+            newButton.textContent = "Hii";
+            document.getElementById("body").appendChild(newButton);
+        }
+    </script>
+
+    <!-- Two main buttons -->
+    <button onclick="createHelloButton()">Add "Hello" Button</button>
+    <button onclick="createHiiButton()">Add "Hii" Button</button>
+</body>
+</html>
+
